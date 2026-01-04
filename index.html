@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Assets Law - مكتب المحاماة الأول في الأردن للعملات الرقمية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* الخطوط */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .font-sans {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* ألوان مخصصة */
+        .bg-burgundy { background-color: #7f1d1d; }
+        .bg-burgundy-dark { background-color: #6b1a1a; }
+        .text-burgundy { color: #7f1d1d; }
+        .border-burgundy { border-color: #7f1d1d; }
+        .bg-cream { background-color: #fef3c7; }
+        .bg-cream-light { background-color: #fffbeb; }
+        
+        /* تأثيرات */
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- ============================================ -->
+    <!-- القائمة العلوية (Navigation) -->
+    <!-- ============================================ -->
+    <nav id="navbar" class="fixed w-full z-50 bg-white shadow-lg border-b-2 border-burgundy transition-all">
+        <div class="max-w-7xl mx-auto px-6 py-5">
+            <div class="flex justify-between items-center">
+                <!-- الشعار -->
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-burgundy flex items-center justify-center">
+                        <svg class="w-7 h-7 text-amber-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <!-- 📝 يمكن تغيير اسم المكتب هنا -->
+                        <div class="text-2xl font-bold tracking-tight text-burgundy">DIGITAL ASSETS LAW</div>
+                        <div class="text-xs text-burgundy tracking-widest font-sans">JORDAN'S FIRST CRYPTO LAW FIRM</div>
+                    </div>
+                </div>
+
+                <!-- قائمة التنقل -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy transition">HOME</a>
+                    <a href="#about" class="text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy transition">ABOUT</a>
+                    <a href="#services" class="text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy transition">PRACTICE AREAS</a>
+                    <a href="#why-us" class="text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy transition">WHY US</a>
+                    <a href="#insights" class="text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy transition">INSIGHTS</a>
+                    <a href="#contact" class="text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy transition">CONTACT</a>
+                    <a href="#contact" class="bg-burgundy text-amber-50 px-7 py-3 text-sm font-semibold tracking-widest font-sans hover:bg-burgundy-dark transition shadow-md">
+                        CONSULT NOW
+                    </a>
+                </div>
+
+                <!-- زر القائمة للموبايل -->
+                <button id="mobile-menu-btn" class="md:hidden text-burgundy">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- القائمة المنسدلة للموبايل -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="#home" class="block text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy">HOME</a>
+                <a href="#about" class="block text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy">ABOUT</a>
+                <a href="#services" class="block text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy">PRACTICE AREAS</a>
+                <a href="#why-us" class="block text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy">WHY US</a>
+                <a href="#insights" class="block text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy">INSIGHTS</a>
+                <a href="#contact" class="block text-sm tracking-widest font-sans text-slate-700 hover:text-burgundy">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- القسم الرئيسي (Hero Section) -->
+    <!-- ============================================ -->
+    <section id="home" class="relative pt-40 pb-24 px-6 bg-gradient-to-br from-amber-50 via-white to-red-50">
+        <div class="max-w-7xl mx-auto relative">
+            <div class="max-w-4xl">
+                <!-- 📝 يمكن تغيير النص التعريفي هنا -->
+                <div class="inline-block px-5 py-2 bg-burgundy mb-8">
+                    <span class="text-amber-50 text-sm font-bold tracking-widest font-sans">JORDAN'S PIONEERING LEGAL PRACTICE</span>
+                </div>
+                
+                <!-- 📝 العنوان الرئيسي - غيره حسب الحاجة -->
+                <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-tight text-burgundy">
+                    The First Crypto & Digital Asset Law Firm in Jordan
+                </h1>
+                
+                <!-- 📝 النص التوضيحي -->
+                <p class="text-xl text-slate-700 mb-12 leading-relaxed max-w-3xl font-sans">
+                    Providing legal certainty in the digital economy. Expert counsel at the intersection of cryptocurrency regulation, blockchain technology, and traditional banking law.
+                </p>
+
+                <!-- أزرار الإجراءات -->
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <a href="#contact" class="group bg-burgundy text-amber-50 px-10 py-5 text-lg font-bold tracking-widest font-sans hover:bg-burgundy-dark transition shadow-lg flex items-center justify-center">
+                        REQUEST LEGAL CONSULTATION
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="border-3 border-burgundy text-burgundy px-10 py-5 text-lg font-bold tracking-widest font-sans hover:bg-red-50 transition text-center">
+                        SPEAK TO AN EXPERT
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- المزايا الثلاثة -->
+        <div class="max-w-7xl mx-auto mt-24 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- 📝 يمكن تعديل هذه المزايا -->
+            <div class="border-2 border-burgundy p-8 bg-white hover:bg-red-50 transition shadow-md hover-lift">
+                <div class="text-red-300 text-5xl font-bold mb-4">01</div>
+                <h3 class="text-2xl font-bold mb-3 text-burgundy">Market Leadership</h3>
+                <p class="text-slate-700 font-sans">First dedicated crypto law practice in Jordan</p>
+            </div>
+
+            <div class="border-2 border-burgundy p-8 bg-white hover:bg-red-50 transition shadow-md hover-lift">
+                <div class="text-red-300 text-5xl font-bold mb-4">02</div>
+                <h3 class="text-2xl font-bold mb-3 text-burgundy">Technical Expertise</h3>
+                <p class="text-slate-700 font-sans">Deep blockchain and cryptographic knowledge</p>
+            </div>
+
+            <div class="border-2 border-burgundy p-8 bg-white hover:bg-red-50 transition shadow-md hover-lift">
+                <div class="text-red-300 text-5xl font-bold mb-4">03</div>
+                <h3 class="text-2xl font-bold mb-3 text-burgundy">Regulatory Mastery</h3>
+                <p class="text-slate-700 font-sans">Comprehensive financial law compliance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- قسم عن المكتب (About Section) -->
+    <!-- ============================================ -->
+    <section id="about" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <!-- 📝 عنوان القسم -->
+                    <h2 class="text-5xl md:text-6xl font-bold mb-8 text-burgundy">
+                        Legal Innovation for the Digital Age
+                    </h2>
+                    
+                    <!-- 📝 نصوص تعريفية عن المكتب -->
+                    <div class="space-y-6 text-slate-700 leading-relaxed text-lg font-sans">
+                        <p>
+                            We represent a fundamental shift in legal services for Jordan's financial sector. As the nation's first law firm dedicated exclusively to cryptocurrency, blockchain, and digital banking law, we bridge traditional legal frameworks with emerging technological realities.
+                        </p>
+                        <p>
+                            Our practice combines rigorous regulatory expertise with technical proficiency in distributed ledger technology, cryptographic systems, and digital asset architecture. We advise financial institutions, cryptocurrency exchanges, blockchain startups, and high-net-worth individuals navigating the complex intersection of innovation and compliance.
+                        </p>
+                        <p>
+                            Operating within Jordan's legal framework while maintaining awareness of international regulatory developments, we provide strategic counsel that balances innovation with legal certainty.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- صناديق المهمة والرؤية -->
+                <div class="space-y-6">
+                    <!-- 📝 المهمة -->
+                    <div class="border-l-4 border-burgundy pl-8 py-6 bg-cream">
+                        <h3 class="text-2xl font-bold mb-3 text-burgundy">Our Mission</h3>
+                        <p class="text-slate-700 font-sans leading-relaxed">To establish Jordan as a jurisdiction of legal clarity for digital assets through authoritative counsel, regulatory engagement, and client-centered advocacy.</p>
+                    </div>
+                    
+                    <!-- 📝 النهج -->
+                    <div class="border-l-4 border-burgundy pl-8 py-6 bg-red-50">
+                        <h3 class="text-2xl font-bold mb-3 text-burgundy">Our Approach</h3>
+                        <p class="text-slate-700 font-sans leading-relaxed">Technical competence meets legal precision. We decode blockchain complexity into actionable legal strategies that protect interests and enable growth.</p>
+                    </div>
+
+                    <!-- 📝 الالتزام -->
+                    <div class="border-l-4 border-burgundy pl-8 py-6 bg-cream">
+                        <h3 class="text-2xl font-bold mb-3 text-burgundy">Our Commitment</h3>
+                        <p class="text-slate-700 font-sans leading-relaxed">Absolute confidentiality, regulatory integrity, and unwavering client advocacy in every engagement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- الخدمات القانونية (Practice Areas) -->
+    <!-- ============================================ -->
+    <section id="services" class="py-24 px-6 bg-gradient-to-b from-red-50 to-amber-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 text-burgundy">
+                    Specialized Legal Services
+                </h2>
+                <p class="text-slate-700 text-xl max-w-3xl mx-auto font-sans">
+                    Comprehensive legal counsel across the full spectrum of digital asset and financial technology law
+                </p>
+            </div>
+
+            <!-- 📝 الخدمات - يمكن إضافة أو حذف خدمات -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- خدمة 1 -->
+                <div class="group border-2 border-burgundy p-8 hover:bg-white transition shadow-md bg-cream hover-lift">
+                    <div class="text-burgundy mb-5 text-4xl">📈</div>
+                    <h3 class="text-xl font-bold mb-4 text-burgundy">Cryptocurrency & Digital Asset Regulation</h3>
+                    <p class="text-slate-700 leading-relaxed font-sans">Comprehensive legal guidance on digital asset ownership, trading, and regulatory compliance within Jordan's evolving legal framework.</p>
+                </div>
+
+                <!-- خدمة 2 -->
+                <div class="group border-2 border-burgundy p-8 hover:bg-white transition shadow-md bg-cream hover-lift">
+                    <div class="text-burgundy mb-5 text-4xl">🛡️</div>
+                    <h3 class="text-xl font-bold mb-4 text-burgundy">Blockchain & Smart Contract Advisory</h3>
+                    <p class="text-slate-700 leading-relaxed font-sans">Expert legal analysis of blockchain implementations, smart contract frameworks, and distributed ledger technology applications.</p>
+                </div>
+
+                <!-- خدمة 3 -->
+                <div class="group border-2 border-burgundy p-8 hover:bg-white transition shadow-md bg-cream hover-lift">
+                    <div class="text-burgundy mb-5 text-4xl">⚖️</div>
+                    <h3 class="text-xl font-bold mb-4 text-burgundy">Banking & Financial Services Law</h3>
+                    <p class="text-slate-700 leading-relaxed font-sans">Traditional banking law expertise adapted for the digital age, ensuring compliance with Central Bank of Jordan regulations.</p>
+                </div>
+
+                <!-- خدمة 4 -->
+                <div class="group border-2 border-burgundy p-8 hover:bg-white transition shadow-md bg-cream hover-lift">
+                    <div class="text-burgundy mb-5 text-4xl">🔒</div>
+                    <h3 class="text-xl font-bold mb-4 text-burgundy">Crypto Compliance & Risk Management</h3>
+                    <p class="text-slate-700 leading-relaxed font-sans">Strategic compliance frameworks addressing regulatory requirements, operational risks, and legal safeguards for digital asset operations.</p>
+                </div>
+
+                <!-- خدمة 5 -->
+                <div class="group border-2 border-burgundy p-8 hover:bg-white transition shadow-md bg-cream hover-lift">
+                    <div class="text-burgundy mb-5 text-4xl">📄</div>
+                    <h3 class="text-xl font-bold mb-4 text-burgundy">AML / KYC Legal Advisory</h3>
+                    <p class="text-slate-700 leading-relaxed font-sans">Anti-money laundering and know-your-customer compliance strategies tailored for cryptocurrency exchanges and financial institutions.</p>
+                </div>
+
+                <!-- خدمة 6 -->
+                <div class="group border-2 border-burgundy p-8 hover:bg-white transition shadow-md bg-cream hover-lift">
+                    <div class="text-burgundy mb-5 text-4xl">👥</div>
+                    <h3 class="text-xl font-bold mb-4 text-burgundy">FinTech & Payment Systems</h3>
+                    <p class="text-slate-700 leading-relaxed font-sans">Legal structuring for payment service providers, digital wallets, and innovative financial technology solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- لماذا نحن (Why Choose Us) -->
+    <!-- ============================================ -->
+    <section id="why-us" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 text-burgundy">
+                    Why Choose Us
+                </h2>
+                <p class="text-slate-700 text-xl max-w-3xl mx-auto font-sans">
+                    Unparalleled expertise at the forefront of digital asset law in Jordan
+                </p>
+            </div>
+
+            <!-- 📝 الأسباب - يمكن إضافة المزيد -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+                <div class="flex items-start space-x-5 p-8 border-2 border-burgundy bg-cream hover:bg-white transition shadow-md hover-lift">
+                    <div class="flex-shrink-0 w-7 h-7 bg-burgundy flex items-center justify-center mt-1">
+                        <span class="text-amber-50">✓</span>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed font-sans">Jordan's first law firm exclusively dedicated to cryptocurrency and digital asset law</p>
+                </div>
+
+                <div class="flex items-start space-x-5 p-8 border-2 border-burgundy bg-cream hover:bg-white transition shadow-md hover-lift">
+                    <div class="flex-shrink-0 w-7 h-7 bg-burgundy flex items-center justify-center mt-1">
+                        <span class="text-amber-50">✓</span>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed font-sans">Deep technical understanding of blockchain architecture and cryptographic systems</p>
+                </div>
+
+                <div class="flex items-start space-x-5 p-8 border-2 border-burgundy bg-cream hover:bg-white transition shadow-md hover-lift">
+                    <div class="flex-shrink-0 w-7 h-7 bg-burgundy flex items-center justify-center mt-1">
+                        <span class="text-amber-50">✓</span>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed font-sans">Extensive banking and financial services regulatory expertise</p>
+                </div>
+
+                <div class="flex items-start space-x-5 p-8 border-2 border-burgundy bg-cream hover:bg-white transition shadow-md hover-lift">
+                    <div class="flex-shrink-0 w-7 h-7 bg-burgundy flex items-center justify-center mt-1">
+                        <span class="text-amber-50">✓</span>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed font-sans">Compliance-driven approach aligned with international AML/CFT standards</p>
+                </div>
+
+                <div class="flex items-start space-x-5 p-8 border-2 border-burgundy bg-cream hover:bg-white transition shadow-md hover-lift">
+                    <div class="flex-shrink-0 w-7 h-7 bg-burgundy flex items-center justify-center mt-1">
+                        <span class="text-amber-50">✓</span>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed font-sans">Absolute client confidentiality and discretionary legal counsel</p>
+                </div>
+
+                <div class="flex items-start space-x-5 p-8 border-2 border-burgundy bg-cream hover:bg-white transition shadow-md hover-lift">
+                    <div class="flex-shrink-0 w-7 h-7 bg-burgundy flex items-center justify-center mt-1">
+                        <span class="text-amber-50">✓</span>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed font-sans">Proactive engagement with regulatory developments across MENA jurisdictions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- المقالات القانونية (Insights) -->
+    <!-- ============================================ -->
+    <section id="insights" class="py-24 px-6 bg-gradient-to-b from-amber-50 to-red-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 text-burgundy">
+                    Legal Insights
+                </h2>
+                <p class="text-slate-700 text-xl max-w-3xl mx-auto font-sans">
+                    Thought leadership on cryptocurrency regulation and digital asset law
+                </p>
+            </div>
+
+            <!-- 📝 المقالات - يمكن إضافة المزيد -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- مقال 1 -->
+                <div class="border-2 border-burgundy p-8 hover:bg-white transition group cursor-pointer bg-white shadow-md hover-lift">
+                    <div class="text-burgundy text-sm font-bold mb-3 tracking-widest font-sans">REGULATORY UPDATE</div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-red-800 transition text-burgundy">The Regulatory Landscape for Digital Assets in Jordan</h3>
+                    <div class="text-slate-600 mb-5 font-sans">December 2024</div>
+                    <div class="flex items-center text-burgundy text-sm font-bold tracking-widest font-sans">
+                        READ MORE 
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- مقال 2 -->
+                <div class="border-2 border-burgundy p-8 hover:bg-white transition group cursor-pointer bg-white shadow-md hover-lift">
+                    <div class="text-burgundy text-sm font-bold mb-3 tracking-widest font-sans">LEGAL ANALYSIS</div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-red-800 transition text-burgundy">Smart Contract Enforceability Under Jordanian Contract Law</h3>
+                    <div class="text-slate-600 mb-5 font-sans">November 2024</div>
+                    <div class="flex items-center text-burgundy text-sm font-bold tracking-widest font-sans">
+                        READ MORE 
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- مقال 3 -->
+                <div class="border-2 border-burgundy p-8 hover:bg-white transition group cursor-pointer bg-white shadow-md hover-lift">
+                    <div class="text-burgundy text-sm font-bold mb-3 tracking-widest font-sans">COMPLIANCE ADVISORY</div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-red-800 transition text-burgundy">AML Compliance Requirements for Cryptocurrency Exchanges</h3>
+                    <div class="text-slate-600 mb-5 font-sans">October 2024</div>
+                    <div class="flex items-center text-burgundy text-sm font-bold tracking-widest font-sans">
+                        READ MORE 
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- نموذج التواصل (Contact Section) -->
+    <!-- ============================================ -->
+    <section id="contact" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 text-burgundy">
+                    Secure Legal Consultation
+                </h2>
+                <p class="text-slate-700 text-xl font-sans">
+                    Confidential counsel for your digital asset and financial law requirements
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- نموذج الاتصال -->
+                <div>
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold mb-3 text-burgundy tracking-wider font-sans">FULL NAME</label>
+                            <input type="text" id="name" class="w-full bg-cream border-2 border-burgundy px-5 py-4 focus:outline-none focus:border-red-800 transition font-sans">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-3 text-burgundy tracking-wider font-sans">EMAIL ADDRESS</label>
+                            <input type="email" id="email" class="w-full bg-cream border-2 border-burgundy px-5 py-4 focus:outline-none focus:border-red-800 transition font-sans">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-3 text-burgundy tracking-wider font-sans">LEGAL INQUIRY TYPE</label>
+                            <select id="inquiry-type" class="w-full bg-cream border-2 border-burgundy px-5 py-4 focus:outline-none focus:border-red-800 transition text-slate-700 font-sans">
+                                <option>Cryptocurrency Regulation</option>
+                                <option>Blockchain Advisory</option>
+                                <option>Banking Law</option>
+                                <option>Compliance</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-3 text-burgundy tracking-wider font-sans">MESSAGE</label>
+                            <textarea id="message" rows="4" class="w-full bg-cream border-2 border-burgundy px-5 py-4 focus:outline-none focus:border-red-800 transition font-sans"></textarea>
+                        </div>
+                        <button onclick="submitForm()" class="w-full bg-burgundy text-amber-50 py-5 font-bold tracking-widest hover:bg-burgundy-dark transition shadow-lg font-sans">
+                            SUBMIT CONSULTATION REQUEST
+                        </button>
+                    </div>
+                </div>
+
+                <!-- معلومات الاتصال -->
+                <!-- 📝 غيّر معلومات التواصل هنا -->
+                <div class="space-y-8">
+                    <div class="border-l-4 border-burgundy pl-8 bg-cream py-6">
+                        <h3 class="text-2xl font-bold mb-3 text-burgundy">Office Location</h3>
+                        <p class="text-slate-700 font-sans leading-relaxed">
+                            Digital Assets Law Firm<br>
+                            Amman, Jordan<br>
+                            [Professional Business District]
+                        </p>
+                    </div>
+
+                    <div class="border-l-4 border-burgundy pl-8 bg-red-50 py-6">
+                        <h3 class="text-2xl font-bold mb-3 text-burgundy">Contact Information</h3>
+                        <p class="text-slate-700 font-sans leading-relaxed">
+                            Email: contact@digitalassetslaw.jo<br>
+                            Phone: +962 [Number]<br>
+                            Secure Line: [Encrypted Contact]
+                        </p>
+                    </div>
+
+                    <div class="border-l-4 border-burgundy pl-8 bg-cream py-6">
+                        <h3 class="text-2xl font-bold mb-3 text-burgundy">Consultation Hours</h3>
+                        <p class="text-slate-700 font-sans leading-relaxed">
+                            Sunday - Thursday: 9:00 AM - 6:00 PM<br>
+                            Emergency consultations available<br>
+                            All communications confidential
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- التذييل (Footer) -->
+    <!-- ============================================ -->
+    <footer class="border-t-2 border-burgundy py-16 px-6 bg-gradient-to-b from-amber-50 to-red-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-burgundy flex items-center justify-center">
+                            <svg class="w-6 h-6 text-amber-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path>
+                            </svg>
+                        </div>
+                        <div class="text-xl font-bold text-burgundy">DIGITAL ASSETS LAW</div>
+                    </div>
+                    <p class="text-slate-600 font-sans">
+                        Jordan's first cryptocurrency and digital asset law firm
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-5 text-burgundy tracking-wider">PRACTICE AREAS</h4>
+                    <ul class="space-y-3 font-sans text-slate-700">
+                        <li><a href="#services" class="hover:text-burgundy transition">Crypto Regulation</a></li>
+                        <li><a href="#services" class="hover:text-burgundy transition">Blockchain Advisory</a></li>
+                        <li><a href="#services" class="hover:text-burgundy transition">Banking Law</a></li>
+                        <li><a href="#services" class="hover:text-burgundy transition">Compliance</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-5 text-burgundy tracking-wider">RESOURCES</h4>
+                    <ul class="space-y-3 font-sans text-slate-700">
+                        <li><a href="#insights" class="hover:text-burgundy transition">Legal Insights</a></li>
+                        <li><a href="#insights" class="hover:text-burgundy transition">Regulatory Updates</a></li>
+                        <li><a href="#about" class="hover:text-burgundy transition">Case Studies</a></li>
+                        <li><a href="#contact" class="hover:text-burgundy transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-5 text-burgundy tracking-wider">LEGAL</h4>
+                    <ul class="space-y-3 font-sans text-slate-700">
+                        <li><a href="#" class="hover:text-burgundy transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-burgundy transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-burgundy transition">Client Agreement</a></li>
+                        <li><a href="#" class="hover:text-burgundy transition">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t-2 border-burgundy pt-10 text-center text-slate-600 font-sans">
+                <p class="text-base">© 2025 Digital Assets Law Firm. All rights reserved. | Regulated legal practice in the Hashemite Kingdom of Jordan</p>
+                <p class="mt-3 text-sm">This website does not constitute legal advice. Consultation required for specific legal matters.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- JavaScript للتفاعلات -->
+    <!-- ============================================ -->
+    <script>
+        // قائمة الموبايل
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // إغلاق القائمة في الموبايل
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // وظيفة إرسال النموذج
+        // 📝 يمكن ربطها بخدمة بريد إلكتروني أو قاعدة بيانات
+        function submitForm() {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const inquiryType = document.getElementById('inquiry-type').value;
+            const message = document.getElementById('message').value;
+
+            if (!name || !email || !message) {
+                alert('Please fill in all required fields / الرجاء ملء جميع الحقول المطلوبة');
+                return;
+            }
+
+            // هنا يمكن إضافة كود لإرسال البيانات لخادم أو بريد إلكتروني
+            alert('Thank you for your inquiry! We will contact you within 24 hours.\n\nشكراً لاستفسارك! سنتواصل معك خلال 24 ساعة.');
+            
+            // تفريغ النموذج
+            document.getElementById('name').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('message').value = '';
+        }
+
+        // تأثير الـ navbar عند التمرير
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-xl');
+            } else {
+                navbar.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+
+</body>
+</html>
